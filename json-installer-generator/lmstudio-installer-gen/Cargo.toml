@@ -1,0 +1,43 @@
+[package]
+name = "lmstudio-installer-gen"
+version = "1.0.0"
+edition = "2021"
+authors = ["Sam Scarrow <sam@scarrow.io>"]
+description = "Generate one-click LM Studio MCP installers from JSON configuration"
+repository = "https://github.com/samscarrow/lmstudio-installer-gen"
+homepage = "https://samscarrow.github.io/mcp-servers-lmstudio"
+documentation = "https://docs.rs/lmstudio-installer-gen"
+readme = "README.md"
+license = "MIT"
+keywords = ["lmstudio", "mcp", "installer", "generator", "cli"]
+categories = ["command-line-utilities", "development-tools", "config"]
+
+[dependencies]
+clap = { version = "4.5", features = ["derive", "cargo"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+base64 = "0.22"
+urlencoding = "2.1"
+tera = "1.19"
+reqwest = { version = "0.12", features = ["json", "blocking"] }
+tokio = { version = "1.35", features = ["full"] }
+anyhow = "1.0"
+thiserror = "1.0"
+jsonschema = "0.18"
+chrono = "0.4"
+colored = "2.1"
+indicatif = "0.17"
+dirs = "5.0"
+log = "0.4"
+env_logger = "0.11"
+
+[dev-dependencies]
+tempfile = "3.8"
+assert_cmd = "2.0"
+predicates = "3.0"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

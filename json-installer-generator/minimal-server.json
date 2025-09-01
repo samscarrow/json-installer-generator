@@ -1,0 +1,31 @@
+{
+  "name": "Simple MCP Server",
+  "description": "A basic MCP server for LM Studio integration",
+  "version": "1.0.0",
+  "author": {
+    "name": "Developer"
+  },
+  "server": {
+    "type": "stdio",
+    "command": "node",
+    "args": [
+      "server.js"
+    ]
+  },
+  "deployment": {
+    "github": {
+      "repository": "user/repo"
+    },
+    "output": {
+      "template": "minimal"
+    }
+  },
+  "metadata": {
+    "tags": [
+      "basic",
+      "nodejs"
+    ],
+    "category": "utility",
+    "license": "MIT"
+  }
+}

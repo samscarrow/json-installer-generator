@@ -1,0 +1,55 @@
+{
+  "name": "lmstudio-mcp-server",
+  "version": "1.0.1",
+  "description": "LM Studio MCP server with concurrent multi-agent support and memory safety",
+  "main": "index.js",
+  "bin": {
+    "lmstudio-mcp-server": "bin/lmstudio-mcp.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "postinstall": "node postinstall.js"
+  },
+  "keywords": [
+    "lmstudio",
+    "mcp",
+    "model-control-protocol",
+    "llm",
+    "ai",
+    "claude",
+    "concurrent",
+    "async"
+  ],
+  "author": {
+    "name": "Sam Scarrow",
+    "email": "sam@scarrow.io",
+    "url": "https://github.com/samscarrow"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/samscarrow/lmstudio-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samscarrow/lmstudio-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/samscarrow/lmstudio-mcp/issues"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {},
+  "files": [
+    "bin/",
+    "lib/",
+    "index.js",
+    "postinstall.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "preferGlobal": false,
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

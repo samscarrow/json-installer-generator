@@ -1,0 +1,75 @@
+{
+  "name": "LM Studio Concurrent MCP",
+  "description": "Advanced concurrent multi-agent MCP server with memory safety and async support for LM Studio integration",
+  "version": "2.0.0",
+  "author": {
+    "name": "Sam Scarrow",
+    "email": "sam@scarrow.io",
+    "url": "https://github.com/samscarrow"
+  },
+  "server": {
+    "type": "stdio",
+    "command": "python3",
+    "args": ["/path/to/lmstudio_bridge.py"],
+    "env": {
+      "LMSTUDIO_API_BASE": "http://localhost:1234/v1",
+      "LOG_LEVEL": "INFO",
+      "MAX_CONCURRENT": "5"
+    }
+  },
+  "deployment": {
+    "github": {
+      "repository": "samscarrow/mcp-servers-lmstudio",
+      "branch": "gh-pages",
+      "path": "",
+      "token_env": "GITHUB_TOKEN"
+    },
+    "output": {
+      "filename": "lmstudio-concurrent-installer.html",
+      "template": "modern",
+      "theme": {
+        "primary_color": "#667eea",
+        "secondary_color": "#764ba2"
+      }
+    }
+  },
+  "features": {
+    "prerequisites": [
+      {
+        "name": "Python 3.7+",
+        "check_command": "python3 --version",
+        "install_url": "https://python.org/downloads",
+        "required": true
+      },
+      {
+        "name": "LM Studio",
+        "install_url": "https://lmstudio.ai",
+        "required": true
+      }
+    ],
+    "post_install": [
+      {
+        "type": "message",
+        "content": "🎉 Installation complete! Start LM Studio and load a model to begin.",
+        "description": "Success message"
+      },
+      {
+        "type": "url",
+        "content": "https://docs.lmstudio.ai/mcp",
+        "description": "Open MCP documentation"
+      }
+    ],
+    "analytics": {
+      "tracking_id": "G-EXAMPLE123",
+      "events": ["install_attempt", "install_success"]
+    }
+  },
+  "metadata": {
+    "tags": ["ai", "llm", "concurrent", "async", "memory-safe"],
+    "category": "ai",
+    "license": "MIT",
+    "homepage": "https://github.com/samscarrow/lmstudio-mcp",
+    "documentation": "https://github.com/samscarrow/lmstudio-mcp/blob/main/README.md",
+    "support": "https://github.com/samscarrow/lmstudio-mcp/issues"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LM Studio Installer Configuration",
+  "description": "Schema for generating LM Studio MCP installers from JSON configuration",
+  "type": "object",
+  "required": ["name", "description", "server", "deployment"],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Display name for the installer"
+    },
+    "description": {
+      "type": "string",
+      "description": "Description of the MCP server functionality"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$",
+      "description": "Semantic version of the installer"
+    },
+    "author": {
+      "type": "object",
+      "properties": {
+        "name": {"type": "string"},
+        "email": {"type": "string", "format": "email"},
+        "url": {"type": "string", "format": "uri"}
+      },
+      "required": ["name"]
+    },
+    "server": {
+      "type": "object",
+      "description": "MCP server configuration",
+      "oneOf": [
+        {
+          "title": "stdio server",
+          "properties": {
+            "type": {"const": "stdio"},
+            "command": {"type": "string"},
+            "args": {
+              "type": "array",
+              "items": {"type": "string"}
+            },
+            "env": {
+              "type": "object",
+              "additionalProperties": {"type": "string"}
+            }
+          },
+          "required": ["type", "command"]
+        },
+        {
+          "title": "SSE server",
+          "properties": {
+            "type": {"const": "sse"},
+            "url": {"type": "string", "format": "uri"},
+            "headers": {
+              "type": "object",
+              "additionalProperties": {"type": "string"}
+            }
+          },
+          "required": ["type", "url"]
+        }
+      ]
+    },
+    "deployment": {
+      "type": "object",
+      "description": "Deployment configuration",
+      "properties": {
+        "github": {
+          "type": "object",
+          "properties": {
+            "repository": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9_.-]+/[a-zA-Z0-9_.-]+$",
+              "description": "GitHub repository in format owner/repo"
+            },
+            "branch": {
+              "type": "string",
+              "default": "gh-pages",
+              "description": "Target branch for GitHub Pages deployment"
+            },
+            "path": {
+              "type": "string",
+              "default": "installers",
+              "description": "Directory path within repository"
+            },
+            "token_env": {
+              "type": "string",
+              "default": "GITHUB_TOKEN",
+              "description": "Environment variable containing GitHub token"
+            }
+          },
+          "required": ["repository"]
+        },
+        "output": {
+          "type": "object",
+          "properties": {
+            "filename": {
+              "type": "string",
+              "description": "Custom output filename (auto-generated if not provided)"
+            },
+            "template": {
+              "type": "string",
+              "enum": ["modern", "minimal", "enterprise"],
+              "default": "modern",
+              "description": "HTML template style"
+            },
+            "theme": {
+              "type": "object",
+              "properties": {
+                "primary_color": {"type": "string", "pattern": "^#[0-9A-Fa-f]{6}$"},
+                "secondary_color": {"type": "string", "pattern": "^#[0-9A-Fa-f]{6}$"},
+                "background": {"type": "string"}
+              }
+            }
+          }
+        }
+      },
+      "required": ["github"]
+    },
+    "features": {
+      "type": "object",
+      "description": "Optional feature configurations",
+      "properties": {
+        "prerequisites": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {"type": "string"},
+              "check_command": {"type": "string"},
+              "install_url": {"type": "string", "format": "uri"},
+              "required": {"type": "boolean", "default": true}
+            },
+            "required": ["name"]
+          }
+        },
+        "post_install": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": {"enum": ["command", "url", "message"]},
+              "content": {"type": "string"},
+              "description": {"type": "string"}
+            },
+            "required": ["type", "content"]
+          }
+        },
+        "analytics": {
+          "type": "object",
+          "properties": {
+            "tracking_id": {"type": "string"},
+            "events": {
+              "type": "array",
+              "items": {"type": "string"}
+            }
+          }
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Additional metadata",
+      "properties": {
+        "tags": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "category": {
+          "type": "string",
+          "enum": ["ai", "productivity", "development", "utility", "integration"]
+        },
+        "license": {"type": "string"},
+        "homepage": {"type": "string", "format": "uri"},
+        "documentation": {"type": "string", "format": "uri"},
+        "support": {"type": "string", "format": "uri"}
+      }
+    }
+  }
+}

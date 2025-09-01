@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LM Studio MCP Installers</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: white;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .header h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        
+        .installers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+        
+        .installer-card {
+            background: rgba(255, 255, 255, 0.95);
+            color: #333;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+        }
+        
+        .installer-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .installer-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .installer-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #1a1a1a;
+        }
+        
+        .installer-description {
+            margin-bottom: 25px;
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        .install-btn {
+            display: inline-block;
+            width: 100%;
+            padding: 15px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .install-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+        }
+        
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+        }
+        
+        .tag {
+            background: #e5e7eb;
+            color: #374151;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🚀 LM Studio MCP Installers</h1>
+        <p>Choose your preferred installation method - all provide everything needed to run!</p>
+    </div>
+    
+    <div class="installers-grid">
+        <div class="installer-card">
+            <div class="installer-icon">📦</div>
+            <div class="installer-title">GitHub Direct</div>
+            <div class="installer-description">Install directly from GitHub using UVX - no local setup required</div>
+            <a href="https://samscarrow.github.io/mcp-servers-lmstudio/github-direct-installer.html" class="install-btn">
+                Install with GitHub Direct
+            </a>
+            <div class="tags">
+                <span class="tag">zero-setup</span><span class="tag">uvx</span><span class="tag">recommended</span>
+            </div>
+        </div>
+        <div class="installer-card">
+            <div class="installer-icon">🐳</div>
+            <div class="installer-title">Docker</div>
+            <div class="installer-description">Containerized solution with complete isolation</div>
+            <a href="https://samscarrow.github.io/mcp-servers-lmstudio/docker-installer.html" class="install-btn">
+                Install with Docker
+            </a>
+            <div class="tags">
+                <span class="tag">docker</span><span class="tag">isolated</span><span class="tag">production</span>
+            </div>
+        </div>
+        <div class="installer-card">
+            <div class="installer-icon">⚡</div>
+            <div class="installer-title">One-Line Install</div>
+            <div class="installer-description">Automated script that sets up everything</div>
+            <a href="https://samscarrow.github.io/mcp-servers-lmstudio/one-line-installer.html" class="install-btn">
+                Install with One-Line Install
+            </a>
+            <div class="tags">
+                <span class="tag">auto-install</span><span class="tag">script</span><span class="tag">fast</span>
+            </div>
+        </div>
+        <div class="installer-card">
+            <div class="installer-icon">🔧</div>
+            <div class="installer-title">Local Development</div>
+            <div class="installer-description">For developers who want to modify source code</div>
+            <a href="https://samscarrow.github.io/mcp-servers-lmstudio/local-dev-installer.html" class="install-btn">
+                Install with Local Development
+            </a>
+            <div class="tags">
+                <span class="tag">development</span><span class="tag">source</span><span class="tag">customizable</span>
+            </div>
+        </div>
+        <div class="installer-card">
+            <div class="installer-icon">📦</div>
+            <div class="installer-title">NPX Install</div>
+            <div class="installer-description">For Node.js users - one command setup</div>
+            <a href="https://samscarrow.github.io/mcp-servers-lmstudio/npx-installer.html" class="install-btn">
+                Install with NPX Install
+            </a>
+            <div class="tags">
+                <span class="tag">nodejs</span><span class="tag">npm</span><span class="tag">javascript</span>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <p>All installers provide complete, ready-to-run configurations</p>
+        <p><small>Generated by JSON Installer Generator</small></p>
+    </div>
+</body>
+</html>

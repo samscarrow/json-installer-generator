@@ -1,0 +1,10 @@
+/Users/samscarrow/claude-workspace/sandbox/json-installer-generator/lmstudio-installer-gen/target/package/lmstudio-installer-gen-1.0.0/target/debug/deps/globset-88e9501522936241.d: /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/globset-0.4.16/src/lib.rs /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/globset-0.4.16/src/fnv.rs /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/globset-0.4.16/src/glob.rs /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/globset-0.4.16/src/pathutil.rs
+
+/Users/samscarrow/claude-workspace/sandbox/json-installer-generator/lmstudio-installer-gen/target/package/lmstudio-installer-gen-1.0.0/target/debug/deps/libglobset-88e9501522936241.rlib: /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/globset-0.4.16/src/lib.rs /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/globset-0.4.16/src/fnv.rs /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/globset-0.4.16/src/glob.rs /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/globset-0.4.16/src/pathutil.rs
+
+/Users/samscarrow/claude-workspace/sandbox/json-installer-generator/lmstudio-installer-gen/target/package/lmstudio-installer-gen-1.0.0/target/debug/deps/libglobset-88e9501522936241.rmeta: /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/globset-0.4.16/src/lib.rs /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/globset-0.4.16/src/fnv.rs /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/globset-0.4.16/src/glob.rs /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/globset-0.4.16/src/pathutil.rs
+
+/Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/globset-0.4.16/src/lib.rs:
+/Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/globset-0.4.16/src/fnv.rs:
+/Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/globset-0.4.16/src/glob.rs:
+/Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/globset-0.4.16/src/pathutil.rs:

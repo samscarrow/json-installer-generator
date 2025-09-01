@@ -1,0 +1,73 @@
+{
+  "name": "My LM Studio MCP Server",
+  "description": "A powerful MCP server for LM Studio integration",
+  "version": "1.0.0",
+  "author": {
+    "name": "Your Name",
+    "email": "your.email@example.com",
+    "url": "https://github.com/yourusername"
+  },
+  "server": {
+    "type": "stdio",
+    "command": "python3",
+    "args": [
+      "/path/to/your/server.py"
+    ],
+    "env": {
+      "LMSTUDIO_API_BASE": "http://localhost:1234/v1"
+    }
+  },
+  "deployment": {
+    "github": {
+      "repository": "username/repository",
+      "branch": "gh-pages",
+      "path": "installers",
+      "token_env": "GITHUB_TOKEN"
+    },
+    "output": {
+      "filename": null,
+      "template": "modern",
+      "theme": {
+        "primary_color": "#667eea",
+        "secondary_color": "#764ba2",
+        "background": null
+      }
+    }
+  },
+  "features": {
+    "prerequisites": [
+      {
+        "name": "Python 3.7+",
+        "check_command": "python3 --version",
+        "install_url": "https://python.org/downloads",
+        "required": true
+      },
+      {
+        "name": "LM Studio",
+        "check_command": null,
+        "install_url": "https://lmstudio.ai",
+        "required": true
+      }
+    ],
+    "post_install": [
+      {
+        "type": "message",
+        "content": "🎉 Installation complete! Start LM Studio with a model loaded.",
+        "description": "Success message"
+      }
+    ],
+    "analytics": null
+  },
+  "metadata": {
+    "tags": [
+      "ai",
+      "llm",
+      "mcp"
+    ],
+    "category": "ai",
+    "license": "MIT",
+    "homepage": "https://github.com/yourusername/your-mcp-server",
+    "documentation": null,
+    "support": null
+  }
+}

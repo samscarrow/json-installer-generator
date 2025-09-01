@@ -1,0 +1,69 @@
+{
+  "name": "LM Studio MCP (Docker)",
+  "description": "Containerized MCP server - complete isolation with Docker",
+  "version": "2.0.0",
+  "author": {
+    "name": "Sam Scarrow",
+    "email": "sam@scarrow.io"
+  },
+  "server": {
+    "type": "stdio",
+    "command": "docker",
+    "args": [
+      "run",
+      "-i",
+      "--rm",
+      "--network=host",
+      "--name",
+      "lmstudio-mcp-server",
+      "-e",
+      "LMSTUDIO_API_BASE=http://localhost:1234/v1",
+      "ghcr.io/samscarrow/lmstudio-mcp:latest"
+    ]
+  },
+  "deployment": {
+    "github": {
+      "repository": "samscarrow/mcp-servers-lmstudio",
+      "branch": "gh-pages"
+    },
+    "output": {
+      "filename": "docker-installer.html",
+      "template": "modern",
+      "theme": {
+        "primary_color": "#0066cc",
+        "secondary_color": "#0052a3"
+      }
+    }
+  },
+  "features": {
+    "prerequisites": [
+      {
+        "name": "Docker Desktop",
+        "check_command": "docker --version",
+        "install_url": "https://docker.com/get-started",
+        "required": true
+      },
+      {
+        "name": "LM Studio",
+        "install_url": "https://lmstudio.ai",
+        "required": true
+      }
+    ],
+    "post_install": [
+      {
+        "type": "message",
+        "content": "\ud83d\udc33 Container ready! The Docker image contains everything needed to run.",
+        "description": "Docker success message"
+      }
+    ]
+  },
+  "metadata": {
+    "tags": [
+      "docker",
+      "containerized",
+      "isolated"
+    ],
+    "category": "ai",
+    "license": "MIT"
+  }
+}

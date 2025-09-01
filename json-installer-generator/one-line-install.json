@@ -1,0 +1,61 @@
+{
+  "name": "LM Studio MCP (One-Line Install)",
+  "description": "Automated installer script that sets up everything for you",
+  "version": "2.0.0",
+  "author": {
+    "name": "Sam Scarrow",
+    "email": "sam@scarrow.io"
+  },
+  "server": {
+    "type": "stdio",
+    "command": "/bin/bash",
+    "args": [
+      "-c",
+      "curl -fsSL https://raw.githubusercontent.com/samscarrow/lmstudio-mcp-consolidated/main/install.sh | bash && ~/.local/bin/lmstudio-mcp"
+    ]
+  },
+  "deployment": {
+    "github": {
+      "repository": "samscarrow/mcp-servers-lmstudio",
+      "branch": "gh-pages"
+    },
+    "output": {
+      "filename": "one-line-installer.html",
+      "template": "modern",
+      "theme": {
+        "primary_color": "#ff6b6b",
+        "secondary_color": "#ee5a52"
+      }
+    }
+  },
+  "features": {
+    "prerequisites": [
+      {
+        "name": "bash/curl",
+        "check_command": "curl --version",
+        "required": true
+      },
+      {
+        "name": "LM Studio",
+        "install_url": "https://lmstudio.ai",
+        "required": true
+      }
+    ],
+    "post_install": [
+      {
+        "type": "message",
+        "content": "\u26a1 Auto-installer will download and set up everything automatically!",
+        "description": "Auto-install message"
+      }
+    ]
+  },
+  "metadata": {
+    "tags": [
+      "auto-install",
+      "one-line",
+      "script"
+    ],
+    "category": "ai",
+    "license": "MIT"
+  }
+}

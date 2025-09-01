@@ -1,0 +1,79 @@
+{
+  "name": "AIOS Strategic Orchestration",
+  "description": "AI Operating System with cognitive kernel and strategic orchestration capabilities for LM Studio",
+  "version": "1.0.0",
+  "author": {
+    "name": "Sam Scarrow",
+    "email": "sam@scarrow.io",
+    "url": "https://github.com/samscarrow"
+  },
+  "server": {
+    "type": "stdio",
+    "command": "python",
+    "args": ["-m", "orchestrator.mcp_server"],
+    "env": {
+      "LMSTUDIO_API_BASE": "http://localhost:1234/v1",
+      "PYTHONPATH": "c:\\users\\sscar\\claude-workspace\\workshop\\aios"
+    }
+  },
+  "deployment": {
+    "github": {
+      "repository": "samscarrow/mcp-servers-lmstudio",
+      "branch": "gh-pages",
+      "path": "installers"
+    },
+    "output": {
+      "filename": "aios-orchestration-installer.html",
+      "template": "modern",
+      "theme": {
+        "primary_color": "#6366f1",
+        "secondary_color": "#8b5cf6",
+        "background": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+      }
+    }
+  },
+  "features": {
+    "prerequisites": [
+      {
+        "name": "Python 3.9+",
+        "check_command": "python --version",
+        "install_url": "https://python.org/downloads",
+        "required": true
+      },
+      {
+        "name": "LM Studio",
+        "install_url": "https://lmstudio.ai",
+        "required": true
+      },
+      {
+        "name": "AIOS Repository",
+        "install_url": "https://github.com/samscarrow/AIOS",
+        "required": true
+      }
+    ],
+    "post_install": [
+      {
+        "type": "message",
+        "content": "🧠 AIOS Strategic Orchestration installed! Start LM Studio and load a model.",
+        "description": "Success message"
+      },
+      {
+        "type": "message",
+        "content": "📚 Read the AIOS documentation for advanced cognitive capabilities.",
+        "description": "Documentation reminder"
+      }
+    ],
+    "analytics": {
+      "tracking_id": "G-AIOS-MCP",
+      "events": ["install_attempt", "install_success", "install_error"]
+    }
+  },
+  "metadata": {
+    "tags": ["ai", "cognitive", "orchestration", "mcp", "lmstudio", "reasoning"],
+    "category": "ai-orchestration",
+    "license": "MIT",
+    "homepage": "https://github.com/samscarrow/AIOS",
+    "documentation": "https://github.com/samscarrow/AIOS/blob/main/README.md",
+    "support": "https://github.com/samscarrow/AIOS/issues"
+  }
+}

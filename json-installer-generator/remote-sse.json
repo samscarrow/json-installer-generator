@@ -1,0 +1,49 @@
+{
+  "name": "Remote SSE MCP Server",
+  "description": "Connect to a remote MCP server via Server-Sent Events",
+  "version": "1.0.0",
+  "author": {
+    "name": "Remote Services Inc"
+  },
+  "server": {
+    "type": "sse",
+    "url": "https://api.example.com/mcp/stream",
+    "headers": {
+      "Authorization": "Bearer your-token-here",
+      "X-API-Version": "v1"
+    }
+  },
+  "deployment": {
+    "github": {
+      "repository": "company/mcp-installers"
+    },
+    "output": {
+      "template": "modern",
+      "theme": {
+        "primary_color": "#ff6b6b",
+        "secondary_color": "#4ecdc4"
+      }
+    }
+  },
+  "features": {
+    "prerequisites": [
+      {
+        "name": "Internet Connection",
+        "required": true
+      },
+      {
+        "name": "API Token",
+        "required": true
+      }
+    ]
+  },
+  "metadata": {
+    "tags": [
+      "remote",
+      "sse",
+      "cloud"
+    ],
+    "category": "integration",
+    "license": "Commercial"
+  }
+}

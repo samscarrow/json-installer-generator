@@ -1,0 +1,10 @@
+/Users/samscarrow/claude-workspace/sandbox/json-installer-generator/lmstudio-installer-gen/target/package/lmstudio-installer-gen-1.0.0/target/debug/deps/time_core-cd753f5611dc9079.d: /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.5/src/lib.rs /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.5/src/convert.rs /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.5/src/hint.rs /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.5/src/util.rs
+
+/Users/samscarrow/claude-workspace/sandbox/json-installer-generator/lmstudio-installer-gen/target/package/lmstudio-installer-gen-1.0.0/target/debug/deps/libtime_core-cd753f5611dc9079.rlib: /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.5/src/lib.rs /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.5/src/convert.rs /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.5/src/hint.rs /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.5/src/util.rs
+
+/Users/samscarrow/claude-workspace/sandbox/json-installer-generator/lmstudio-installer-gen/target/package/lmstudio-installer-gen-1.0.0/target/debug/deps/libtime_core-cd753f5611dc9079.rmeta: /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.5/src/lib.rs /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.5/src/convert.rs /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.5/src/hint.rs /Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.5/src/util.rs
+
+/Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.5/src/lib.rs:
+/Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.5/src/convert.rs:
+/Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.5/src/hint.rs:
+/Users/samscarrow/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/time-core-0.1.5/src/util.rs:

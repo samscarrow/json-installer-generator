@@ -1,0 +1,65 @@
+{
+  "name": "LM Studio MCP (NPX)",
+  "description": "Install via NPX - one command setup with Node.js",
+  "version": "1.0.1",
+  "author": {
+    "name": "Sam Scarrow",
+    "email": "sam@scarrow.io"
+  },
+  "server": {
+    "type": "stdio",
+    "command": "npx",
+    "args": [
+      "lmstudio-mcp-server@latest"
+    ],
+    "env": {
+      "LMSTUDIO_API_BASE": "http://localhost:1234/v1"
+    }
+  },
+  "deployment": {
+    "github": {
+      "repository": "samscarrow/mcp-servers-lmstudio",
+      "branch": "gh-pages"
+    },
+    "output": {
+      "filename": "npx-installer.html",
+      "template": "modern",
+      "theme": {
+        "primary_color": "#339933",
+        "secondary_color": "#2d7d32"
+      }
+    }
+  },
+  "features": {
+    "prerequisites": [
+      {
+        "name": "Node.js 16+",
+        "check_command": "node --version",
+        "install_url": "https://nodejs.org",
+        "required": true
+      },
+      {
+        "name": "LM Studio",
+        "install_url": "https://lmstudio.ai",
+        "required": true
+      }
+    ],
+    "post_install": [
+      {
+        "type": "message",
+        "content": "\ud83d\udce6 NPX will download and run the latest version automatically!",
+        "description": "NPX message"
+      }
+    ]
+  },
+  "metadata": {
+    "tags": [
+      "nodejs",
+      "npx",
+      "npm"
+    ],
+    "category": "ai",
+    "license": "MIT",
+    "homepage": "https://npmjs.com/package/lmstudio-mcp-server"
+  }
+}

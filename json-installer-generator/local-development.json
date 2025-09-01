@@ -1,0 +1,77 @@
+{
+  "name": "LM Studio MCP (Local Development)",
+  "description": "For developers who want to run and modify the source code locally",
+  "version": "2.0.0",
+  "author": {
+    "name": "Sam Scarrow",
+    "email": "sam@scarrow.io"
+  },
+  "server": {
+    "type": "stdio",
+    "command": "python3",
+    "args": [
+      "-c",
+      "import subprocess, os; os.chdir(os.path.expanduser('~/lmstudio-mcp')); subprocess.run([os.sys.executable, 'lmstudio_bridge.py'])"
+    ],
+    "env": {
+      "LMSTUDIO_API_BASE": "http://localhost:1234/v1",
+      "LOG_LEVEL": "DEBUG"
+    }
+  },
+  "deployment": {
+    "github": {
+      "repository": "samscarrow/mcp-servers-lmstudio",
+      "branch": "gh-pages"
+    },
+    "output": {
+      "filename": "local-dev-installer.html",
+      "template": "modern",
+      "theme": {
+        "primary_color": "#6f42c1",
+        "secondary_color": "#5a359a"
+      }
+    }
+  },
+  "features": {
+    "prerequisites": [
+      {
+        "name": "Git",
+        "check_command": "git --version",
+        "install_url": "https://git-scm.com",
+        "required": true
+      },
+      {
+        "name": "Python 3.7+",
+        "check_command": "python3 --version",
+        "install_url": "https://python.org",
+        "required": true
+      },
+      {
+        "name": "LM Studio",
+        "install_url": "https://lmstudio.ai",
+        "required": true
+      }
+    ],
+    "post_install": [
+      {
+        "type": "message",
+        "content": "\ud83d\udd27 First clone the repo: git clone https://github.com/samscarrow/lmstudio-mcp-consolidated ~/lmstudio-mcp",
+        "description": "Setup instructions"
+      },
+      {
+        "type": "message",
+        "content": "\ud83d\udce6 Then install deps: cd ~/lmstudio-mcp && pip install -r requirements.txt",
+        "description": "Dependencies"
+      }
+    ]
+  },
+  "metadata": {
+    "tags": [
+      "development",
+      "local",
+      "source-code"
+    ],
+    "category": "ai",
+    "license": "MIT"
+  }
+}

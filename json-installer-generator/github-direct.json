@@ -1,0 +1,64 @@
+{
+  "name": "LM Studio MCP (GitHub Direct)",
+  "description": "Install directly from GitHub using UVX - no local setup required",
+  "version": "2.0.0",
+  "author": {
+    "name": "Sam Scarrow",
+    "email": "sam@scarrow.io"
+  },
+  "server": {
+    "type": "stdio",
+    "command": "uvx",
+    "args": [
+      "https://github.com/samscarrow/lmstudio-mcp-consolidated"
+    ],
+    "env": {
+      "LMSTUDIO_API_BASE": "http://localhost:1234/v1"
+    }
+  },
+  "deployment": {
+    "github": {
+      "repository": "samscarrow/mcp-servers-lmstudio",
+      "branch": "gh-pages"
+    },
+    "output": {
+      "filename": "github-direct-installer.html",
+      "template": "modern",
+      "theme": {
+        "primary_color": "#28a745",
+        "secondary_color": "#20c997"
+      }
+    }
+  },
+  "features": {
+    "prerequisites": [
+      {
+        "name": "Python 3.8+ (with uvx)",
+        "check_command": "uvx --version",
+        "install_url": "https://github.com/astral-sh/uv",
+        "required": true
+      },
+      {
+        "name": "LM Studio",
+        "install_url": "https://lmstudio.ai",
+        "required": true
+      }
+    ],
+    "post_install": [
+      {
+        "type": "message",
+        "content": "\u2705 Ready to use! This installs directly from GitHub with no local setup required.",
+        "description": "Success message"
+      }
+    ]
+  },
+  "metadata": {
+    "tags": [
+      "github-direct",
+      "uvx",
+      "zero-setup"
+    ],
+    "category": "ai",
+    "license": "MIT"
+  }
+}
